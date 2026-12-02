@@ -22,8 +22,8 @@ Agregador de newsletters de tecnologia para a comunidade brasileira. Os e-mails 
 
 ## Fases
 
-- [ ] 1. Objetivo e escopo do MVP
-- [ ] 2. Infra: VPS + Docker + n8n
+- [x] 1. Objetivo e escopo do MVP
+- [x] 2. Infra: VPS + Docker + n8n
 - [ ] 3. Banco: schema no Supabase
 - [ ] 4. Pipeline: Gmail - Gemini - Supabase
 - [ ] 5. Frontend: lista estilo HackerNews
